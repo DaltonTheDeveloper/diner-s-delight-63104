@@ -1,0 +1,19 @@
+{
+  "name": "Diner's Delight",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to Diner's Delight. We're proud to serve Saint Louis.",
+  "services": [],
+  "phone": "",
+  "address": "1504 South Compton Avenue, Saint Louis, MO, 63104",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63104",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#d8fe25",
+    "accent": "#e69a2d"
+  },
+  "recommended_domain": "dinersdelight.us",
+  "template": "bold"
+}
